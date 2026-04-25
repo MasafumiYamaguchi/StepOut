@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap');
+
+.calendar-minimal {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 12px;
+}
+
+.calendar-minimal .fc {
+  --fc-page-bg-color: #000000;
+  --fc-neutral-bg-color: #000000;
+  --fc-border-color: #ffffff;
+  --fc-today-bg-color: #111111;
+  --fc-neutral-text-color: #ffffff;
+  --fc-button-text-color: #000000;
+  --fc-button-bg-color: #ffffff;
+  --fc-button-border-color: #ffffff;
+  --fc-button-hover-bg-color: #eaeaea;
+  --fc-button-hover-border-color: #ffffff;
+  --fc-button-active-bg-color: #dcdcdc;
+  --fc-button-active-border-color: #ffffff;
+
+  color: #ffffff;
+  background: #000000;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+  font-weight: 200;
+}
+
+.calendar-minimal .fc .fc-toolbar.fc-header-toolbar {
+  margin-bottom: 12px;
+}
+
+.calendar-minimal .fc .fc-toolbar-title {
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  font-weight: 600;
+}
+
+.calendar-minimal .fc .fc-button {
+  border-radius: 0;
+  box-shadow: none;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  padding: 0.45em 0.7em;
+}
+
+.calendar-minimal .fc .fc-button:focus {
+  box-shadow: none;
+}
+
+.calendar-minimal .fc .fc-col-header-cell-cushion,
+.calendar-minimal .fc .fc-daygrid-day-number,
+.calendar-minimal .fc .fc-timegrid-axis-cushion,
+.calendar-minimal .fc .fc-timegrid-slot-label-cushion {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 200;
+}
+
+.calendar-minimal .fc .fc-day-today .fc-daygrid-day-number {
+  font-weight: 200;
+}
+
+.calendar-minimal .fc .fc-event {
+  background: #000000;
+  border: 1px solid #ffffff98;
+  color: #ffffff;
+  border-radius: 0;
+  padding: 1px 3px;
+}
+
+.calendar-minimal .fc .fc-event-title,
+.calendar-minimal .fc .fc-event-time {
+  font-size: 0.75rem;
+  font-weight: 200;
+
+}
+
+.calendar-minimal .fc .fc-scrollgrid,
+.calendar-minimal .fc th,
+.calendar-minimal .fc td {
+  border-color: #ffffff98;
+}

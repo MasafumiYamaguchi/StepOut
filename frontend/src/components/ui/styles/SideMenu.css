@@ -1,0 +1,68 @@
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 100%;
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding-top: 20px;
+  left: -300px; /* 初期状態ではメニューを隠す */
+}
+
+.side-menu-shown {
+  left: 0;
+  transition: left 0.3s ease;
+}
+
+.side-menu-hidden {
+  left: -300px;
+  transition: left 0.3s ease;
+}
+
+.menu-icon {
+  width: 40px;
+  height: 30px;
+  position: fixed; /* ← fixedにして常に左上固定 */
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  z-index: 3;
+  display: inline-block;
+}
+
+.menu-icon span {
+  display: block;
+  height: 4px;
+  margin: 6px 0;
+  background: #333;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+
+.menu-icon-open {
+  left: 320px; /* メニューが表示されているときの位置 */
+  transition: left 0.3s ease;
+}
+
+.menu-icon-closed {
+  left: 20px; /* メニューが隠れているときの位置 */
+  transition: left 0.3s ease;
+}
+
+.side-menu-title {
+  font-size: xx-large;
+  margin-bottom: 30px;
+}
+
+.menu-item {
+  margin: 20px 0;
+  font-size: 18px;
+  cursor: pointer;
+}
+.menu-item:hover {
+  color: #ddd;
+}
